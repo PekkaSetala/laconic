@@ -1,0 +1,34 @@
+{
+  "name": "laconic",
+  "description": "Compressed communication mode for Claude Code. Cuts tokens heavily while keeping grammatical, professional prose. Same efficiency target as caveman — without the broken-grammar gimmick.",
+  "author": {
+    "name": "Pekka Setälä",
+    "url": "https://github.com/PekkaSetala"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ${CLAUDE_PLUGIN_ROOT}/hooks/laconic-activate.js",
+            "timeout": 5,
+            "statusMessage": "Loading laconic mode..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ${CLAUDE_PLUGIN_ROOT}/hooks/laconic-mode-tracker.js",
+            "timeout": 5,
+            "statusMessage": "Tracking laconic mode..."
+          }
+        ]
+      }
+    ]
+  }
+}

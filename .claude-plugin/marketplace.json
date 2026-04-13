@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "laconic",
+  "description": "Compressed communication mode for Claude Code. Grammatical, professional prose — cut to minimum tokens. Same efficiency target as caveman, without the broken-grammar gimmick.",
+  "owner": {
+    "name": "Pekka Setälä",
+    "url": "https://github.com/PekkaSetala"
+  },
+  "plugins": [
+    {
+      "name": "laconic",
+      "description": "Short, correct, declarative. Cut filler, meta-narration, affirmations. Keep grammar, keep accuracy, keep code untouched.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
